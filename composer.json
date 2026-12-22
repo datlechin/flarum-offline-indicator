@@ -8,6 +8,7 @@
     ],
     "type": "flarum-extension",
     "license": "MIT",
+    "abandoned": true,
     "require": {
         "flarum/core": "^1.2.0"
     },
