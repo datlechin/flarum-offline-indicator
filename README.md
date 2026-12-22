@@ -1,5 +1,7 @@
 # Offline Indicator
 
+This extension is abandoned and will not be updated for Flarum 2.x. Flarum 2.x shows an offline alert by default.
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-offline-indicator.svg)](https://packagist.org/packages/datlechin/flarum-offline-indicator) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-offline-indicator.svg)](https://packagist.org/packages/datlechin/flarum-offline-indicator)
 
 A [Flarum](http://flarum.org) extension. A simple offline indicator that shows when the user loses internet connection.
